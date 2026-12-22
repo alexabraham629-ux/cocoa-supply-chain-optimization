@@ -1,0 +1,8 @@
+scenario,stage,origin_or_site,destination,tonnes_BE,freight_usd_per_t,days,duty_rate
+Base,bean,Cote d'Ivoire,Netherlands plant,65580,61.9,19.4,0.0
+Base,bean,Cote d'Ivoire,India plant,6970,118.4,29.8,0.165
+Base,bean,Ghana,India plant,22450,117.4,29.7,0.165
+Base,fg,Netherlands plant,EU,60000,150.0,3.0,0.0
+Base,fg,Netherlands plant,GCC,5580,381.0,26.7,0.05
+Base,fg,India plant,India,25000,150.0,3.0,0.0
+Base,fg,India plant,GCC,4420,70.7,11.5,0.05

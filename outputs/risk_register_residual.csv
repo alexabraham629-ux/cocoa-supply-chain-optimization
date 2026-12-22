@@ -1,0 +1,13 @@
+id,category,risk,likelihood,impact,score,res_likelihood,res_impact,res_score
+R1,Supply,"West African crop failure (weather, swollen-shoot virus); 2023/24 CIV -25%, GHA -31%",4,5,20,4,3,12
+R2,Market,"Cocoa price volatility (record US$12,931/t ICE, Dec 2024)",5,4,20,5,2,10
+R4,Regulatory,EUDR non-compliance from 30 Dec 2026: beans not geolocated / deforestation-free,4,5,20,2,5,10
+R5,Social,"Child labour in supply base (1.56 m children, NORC 2020)",4,5,20,3,4,12
+R10,Political,"Export-policy change, taxes, unrest in an origin country",3,4,12,3,2,6
+R8,Fraud,False certificates or mixing of non-traceable beans into certified lots,3,4,12,2,3,6
+R3,Logistics,Red Sea / Suez closure on Europe-Asia finished-goods lanes,3,3,9,3,2,6
+R6,Security,"Cargo theft, tampering or smuggling between farm, warehouse and port",3,3,9,2,2,4
+R7,Quality,Bean mould / chocolate bloom from humidity and heat in transit,3,3,9,2,2,4
+R9,Cyber,"Ransomware on ERP, port community or forwarder systems",2,4,8,2,3,6
+R12,Climate transition,Rising carbon price on shipping (EU ETS) and plant energy,4,2,8,4,1,4
+R11,Trade policy,Tariff change: India duty on chocolate 30% + SWS,2,3,6,2,2,4

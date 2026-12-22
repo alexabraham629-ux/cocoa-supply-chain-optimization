@@ -1,0 +1,14 @@
+parameter,value,type,source
+Bean price,"US$5,742/t",S,"IMF cocoa price via FRED PCOCOUSDM, Oct 2026"
+Origin production & 2023/24 drop,"CIV 1,674 kt (-25%), GHA 449 kt (-31%)",S,ICCO QBCS Vol. LI No. 2
+Origin price differentials,NL 2024 import unit values vs CIV,D,"UN Comtrade HS1801, reporter Netherlands"
+Crop-shock price multiplier,x2.27,D,FRED/IMF: 2024 avg / 2023 avg
+Sea distances,with / without Suez,S,searoute open-source maritime network
+Freight rate,US$0.0161/t-nm,D,"Drewry WCI US$4,032/40ft (26 Nov 2026), 25 t/FEU, ~10,000 nm"
+Red Sea diversion,"Suez closed, freight x2",S/A,UNCTAD: Cape route adds ~12 days Asia-Europe
+India import duty,"beans 16.5%, paste/butter 33%, chocolate 33%",S,India customs tariff (BCD + SWS)
+EU import duty,beans 0%; CIV semi-finished 0% (EPA),S,EU TARIC 1801; EU-CIV stepping-stone EPA
+Ship emissions,9.1 gCO2e/t-km,S,GLEC Framework container factors
+Grid factors,"NL 0.27, IN 0.71, CIV 0.45 tCO2/MWh",S/A,Ember / CEA indicative; CIV assumed
+Carbon price,US$80/tCO2e,S,EU ETS order of magnitude (shipping in ETS since 2024)
+"Demand, capacities, unit & fixed costs, holding, lost sales",see code,A,Representative firm; sensitivity-tested

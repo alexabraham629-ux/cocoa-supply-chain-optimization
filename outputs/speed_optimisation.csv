@@ -1,0 +1,7 @@
+case,carbon_usd_t,optimal_knots,cost_at_opt,cost_at_14kn,days_at_opt,co2_change_vs_14kn
+Beans: Abidjan -> Amsterdam,0,11.0,85.5,88.8,14.5,-38%
+Beans: Abidjan -> Amsterdam,80,10.4,88.5,94.0,15.4,-45%
+Beans: Abidjan -> Amsterdam,200,9.7,92.5,101.8,16.5,-52%
+Chocolate: Amsterdam -> Jebel Ali,0,10.7,511.3,535.1,24.5,-42%
+Chocolate: Amsterdam -> Jebel Ali,80,10.3,523.3,556.3,25.5,-46%
+Chocolate: Amsterdam -> Jebel Ali,200,9.8,539.7,588.2,26.8,-51%

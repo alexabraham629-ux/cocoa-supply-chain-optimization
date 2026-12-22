@@ -1,0 +1,67 @@
+scenario,check,passed
+Base,demand balance: EU,True
+Base,demand balance: India,True
+Base,demand balance: GCC,True
+Base,mass balance: Netherlands plant,True
+Base,mass balance: India plant,True
+Base,supply cap: Cote d'Ivoire,True
+Base,supply cap: Ghana,True
+Base,supply cap: Nigeria,True
+Base,supply cap: Cameroon,True
+Base,supply cap: Ecuador,True
+Base,non-negative flows,True
+Base,demand balance: EU,True
+Base,demand balance: India,True
+Base,demand balance: GCC,True
+Base,mass balance: Netherlands plant,True
+Base,mass balance: India plant,True
+Base,supply cap: Cote d'Ivoire,True
+Base,supply cap: Ghana,True
+Base,supply cap: Nigeria,True
+Base,supply cap: Cameroon,True
+Base,supply cap: Ecuador,True
+Base,non-negative flows,True
+West Africa crop shock,demand balance: EU,True
+West Africa crop shock,demand balance: India,True
+West Africa crop shock,demand balance: GCC,True
+West Africa crop shock,mass balance: Netherlands plant,True
+West Africa crop shock,mass balance: India plant,True
+West Africa crop shock,supply cap: Cote d'Ivoire,True
+West Africa crop shock,supply cap: Ghana,True
+West Africa crop shock,supply cap: Nigeria,True
+West Africa crop shock,supply cap: Cameroon,True
+West Africa crop shock,supply cap: Ecuador,True
+West Africa crop shock,non-negative flows,True
+Red Sea closure,demand balance: EU,True
+Red Sea closure,demand balance: India,True
+Red Sea closure,demand balance: GCC,True
+Red Sea closure,mass balance: Netherlands plant,True
+Red Sea closure,mass balance: India plant,True
+Red Sea closure,supply cap: Cote d'Ivoire,True
+Red Sea closure,supply cap: Ghana,True
+Red Sea closure,supply cap: Nigeria,True
+Red Sea closure,supply cap: Cameroon,True
+Red Sea closure,supply cap: Ecuador,True
+Red Sea closure,non-negative flows,True
+Crop shock + Red Sea,demand balance: EU,True
+Crop shock + Red Sea,demand balance: India,True
+Crop shock + Red Sea,demand balance: GCC,True
+Crop shock + Red Sea,mass balance: Netherlands plant,True
+Crop shock + Red Sea,mass balance: India plant,True
+Crop shock + Red Sea,supply cap: Cote d'Ivoire,True
+Crop shock + Red Sea,supply cap: Ghana,True
+Crop shock + Red Sea,supply cap: Nigeria,True
+Crop shock + Red Sea,supply cap: Cameroon,True
+Crop shock + Red Sea,supply cap: Ecuador,True
+Crop shock + Red Sea,non-negative flows,True
+Carbon price spike,demand balance: EU,True
+Carbon price spike,demand balance: India,True
+Carbon price spike,demand balance: GCC,True
+Carbon price spike,mass balance: Netherlands plant,True
+Carbon price spike,mass balance: India plant,True
+Carbon price spike,supply cap: Cote d'Ivoire,True
+Carbon price spike,supply cap: Ghana,True
+Carbon price spike,supply cap: Nigeria,True
+Carbon price spike,supply cap: Cameroon,True
+Carbon price spike,supply cap: Ecuador,True
+Carbon price spike,non-negative flows,True

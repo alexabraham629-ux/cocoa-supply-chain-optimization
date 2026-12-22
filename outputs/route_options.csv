@@ -1,0 +1,11 @@
+lane,cargo,route,passes_through,nm,days,freight_usd_per_tBE,co2_kg_per_tBE,extra_days_vs_shortest
+Abidjan -> Amsterdam,beans,Shortest (all canals open),none,3837,19.4,61.9,64.7,0.0
+Tema -> NhavaSheva,beans,Shortest (all canals open),south_africa,7279,29.7,117.4,122.7,0.0
+Guayaquil -> Amsterdam,beans,Shortest (all canals open),panama,5713,25.0,92.1,96.3,0.0
+Guayaquil -> Amsterdam,beans,Avoid Panama,chili,10829,40.2,174.7,182.5,15.2
+Guayaquil -> NhavaSheva,beans,Shortest (all canals open),"gibraltar, babalmandab, suez, panama",10201,38.4,164.5,171.9,0.0
+Guayaquil -> NhavaSheva,beans,Avoid Suez / Red Sea,"south_africa, chili",11890,43.4,191.8,200.4,5.0
+Amsterdam -> JebelAli,chocolate,Shortest (all canals open),"ormuz, gibraltar, babalmandab, suez",6299,26.7,381.0,345.0,0.0
+Amsterdam -> JebelAli,chocolate,Avoid Suez / Red Sea,"ormuz, south_africa",11083,41.0,670.3,607.0,14.3
+Amsterdam -> NhavaSheva,chocolate,Shortest (all canals open),"gibraltar, babalmandab, suez",6399,27.0,387.0,350.5,0.0
+Amsterdam -> NhavaSheva,chocolate,Avoid Suez / Red Sea,south_africa,10867,40.3,657.2,595.2,13.3
