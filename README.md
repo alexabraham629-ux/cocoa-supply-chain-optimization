@@ -12,7 +12,7 @@ Côte d'Ivoire and Ghana grew about 49% of the world's cocoa in 2023/24. That se
 
 Public sources: ICCO (production, stocks), UN Comtrade (bean imports), IMF via FRED (prices), Drewry (container freight), Indian and EU tariff schedules, the GLEC framework (ship emissions) and OpenStreetMap road distances through OSRM.
 
-The company, "CocoaCo", is hypothetical. Its demand, capacities and unit costs are assumptions, labelled in the report and sensitivity-tested.
+The company, "CocoaCo", is hypothetical. Its demand, capacities and unit costs are assumptions. Every input is tagged as sourced, derived or assumed in `outputs/parameters_and_sources.csv`, and the main assumptions are sensitivity-tested.
 
 ## Method
 
@@ -51,11 +51,26 @@ Scenario probabilities are judgement-based, planning is annual, and city populat
 ## Repository structure
 
 ```
-├── reports/
-│   ├── report.pdf    # Full report (36 pages)
-│   └── slides.pdf    # 10-slide summary
-└── images/           # Charts from the report
+├── Cocoa_Supply_Chain_Analysis.ipynb   # Walkthrough with code, outputs and interpretation
+├── cocoa_network_model.py              # Network and strategy optimisation model
+├── kraljic_and_routes.py               # Kraljic matrix, sailing speed and vehicle routing
+├── report_figures.py, flows_diagram.py # Diagrams and risk scoring
+├── data/                               # Comtrade, IMF price series, cached road distances
+├── outputs/                            # Result tables, including all inputs with sources
+├── reports/                            # Full report (36 pages) and 10-slide summary
+└── images/                             # Charts from the report
 ```
+
+## How to run
+
+```
+pip install -r requirements.txt
+python cocoa_network_model.py
+python kraljic_and_routes.py
+python report_figures.py
+```
+
+Run from the repository root. A clean re-run reproduces the strategy and routing results above. PuLP is pinned to 2.9.0.
 
 ## Tech stack
 
